@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="az">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Velvet Beet Restorani</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="header-top">
+            <div class="phone">
+                <i class="fas fa-phone"></i>
+                <span>+994 12 345 67 89</span>
+            </div>
+            <div class="logo">
+                <h1>The Velvet Beet</h1>
+                <p class="tagline">Ləzzətin incəlikləri</p>
+            </div>
+            <div class="header-right">
+                <div class="social-icons">
+                    <a href="#"><i class="fab fa-facebook"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-youtube"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                </div>
+                <!-- <div class="language">
+                    <span class="lang-selected">AZ</span>
+                </div> -->
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero -->
+    <section class="hero">
+        <div class="hero-content">
+            <h2 class="restaurant-name">The Velvet Beet</h2>
+            <p class="slogan">Dadı xatirələrə çevirən ləzzət sənəti</p>
+            <a href="#menu" class="cta-button">Menyumuza bax</a>
+        </div>
+    </section>
+
+    <!-- Cart -->
+    <div class="cart-icon" id="cartIcon">
+        <i class="fas fa-shopping-cart"></i>
+        <span class="cart-count">0</span>
+    </div>
+
+    <div class="cart-sidebar" id="cartSidebar">
+        <div class="cart-header">
+            <h3><i class="fas fa-shopping-cart"></i> Səbət</h3>
+            <button class="close-cart">&times;</button>
+        </div>
+        <div class="cart-items"></div>
+        <div class="cart-total">
+            <p>Ümumi: <span class="total-price">0.00</span> AZN</p>
+            <button class="checkout-btn">Sifarişi tamamla</button>
+        </div>
+    </div>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <section class="menu-section" id="menu">
+            <h2 class="section-title">Yeməklərimiz</h2>
+            <p class="section-subtitle">Hər kateqoriyaya klikləyərək yeməkləri görə bilərsiniz</p>
+            
+            <!-- API məlumatları -->
+            <div id="apiDataContainer"></div>
+            
+            <!-- Menyu kateqoriyaları -->
+            <div class="menu-categories" id="menuCategories"></div>
+            
+            <!-- Modal -->
+            <div class="modal-overlay" id="foodModal">
+                <div class="modal-content">
+                    <button class="close-modal">&times;</button>
+                    <div class="modal-body" id="modalBody"></div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="locations">
+                <h3>Filiallarımız</h3>
+                
+                <div class="location">
+                    <h4>The Velvet Beet 28 May</h4>
+                    <p><i class="fas fa-map-marker-alt"></i> 28 May küçəsi 45, Bakı</p>
+                    <p><i class="fas fa-phone"></i> +994 12 345 67 90</p>
+                    <p><i class="fas fa-clock"></i> Hər gün 08:00 - 00:00</p>
+                </div>
+                
+                <div class="location">
+                    <h4>The Velvet Beet Gənclik</h4>
+                    <p><i class="fas fa-map-marker-alt"></i> Gənclik metrosu yaxınlığı, Tbilisi prospekti 8</p>
+                    <p><i class="fas fa-phone"></i> +994 12 345 67 91</p>
+                    <p><i class="fas fa-clock"></i> Hər gün 09:00 - 23:00</p>
+                </div>
+                
+                <div class="location">
+                    <h4>The Velvet Beet Nərimanov</h4>
+                    <p><i class="fas fa-map-marker-alt"></i> Nərimanov rayonu, H.Əliyev prospekti 12</p>
+                    <p><i class="fas fa-phone"></i> +994 12 345 67 92</p>
+                    <p><i class="fas fa-clock"></i> Hər gün 10:00 - 23:00</p>
+                </div>
+                
+                <div class="location">
+                    <h4>The Velvet Beet Fəvvarələr</h4>
+                    <p><i class="fas fa-map-marker-alt"></i> Fəvvarələr meydanı, Nizami küçəsi 25</p>
+                    <p><i class="fas fa-phone"></i> +994 12 345 67 93</p>
+                    <p><i class="fas fa-clock"></i> Hər gün 08:00 - 00:00</p>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2025 The Velvet Beet Restoranı. Bütün hüquqlar qorunur.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
